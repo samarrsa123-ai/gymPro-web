@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agym Pro - Contact</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .overlay {
+        background-color: black;
+        height: 55px;
+      }
+
+      .contact {
+        padding: 60px 20px;
+        text-align: center;
+      }
+
+      .contact h2 {
+        color: #ff4d4d;
+        margin-bottom: 30px;
+        font-size: 28px;
+      }
+
+      form {
+        max-width: 500px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+      }
+
+      form input,
+      form textarea {
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        font-size: 16px;
+      }
+
+      form button {
+        background: #ff4d4d;
+        color: #fff;
+        padding: 12px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: background 0.3s;
+      }
+
+      form button:hover {
+        background: #e63c3c;
+      }
+
+      .footer {
+        background: #ff4d4d;
+        color: #fff;
+        text-align: center;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="overlay">
+      <h1 class="logo">Gym Pro</h1>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="buttons">
+        <a href="login.html" class="login">Log In</a>
+        <a href="signup.html" class="signup">Sign Up</a>
+      </div>
+    </div>
+
+    <section class="contact">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Follow Us -->
+        <div class="footer-column">
+          <h3>Follow us!</h3>
+          <div class="social-icons">
+            <a href="#"><img src="images/facebook.png" alt="Facebook" /></a>
+            <a href="#"><img src="images/instagram.png" alt="Instagram" /></a>
+            <a href="#"><img src="images/tiktok.png" alt="TikTok" /></a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#">Visit our Membership</a></li>
+            <li><a href="#">Our Services</a></li>
+            <li><a href="#">Trainers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Support</h3>
+          <ul>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact Us</h3>
+          <p>ðŸ“ž +123 456 7890</p>
+          <p>ðŸ“§ info@agympro.com</p>
+        </div>
+      </div>
+      <p style="margin-top: 25px; text-align: center">
+        &copy; 2025 Agym Pro. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
